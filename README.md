@@ -1,6 +1,6 @@
 # Open Sailing Guide
 
-[Русский](README.ru.md)
+[Русский](README.ru.md) · [SailClub Academy — обучение яхтингу на русском, 2027](docs/ru/academy/README.md)
 
 Compare charter offers, split costs with your crew and choose a sailing course. A field guide by GetSail and SailClub.
 

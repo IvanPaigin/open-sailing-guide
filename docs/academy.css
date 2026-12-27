@@ -1,0 +1,51 @@
+/* Shared visual layer for the SailClub study tools and guides */
+:root{color-scheme:light;--ocean:#103748;--teal:#00615e;--mist:#e8f1ec;--soft:#f6f7f1;--gold:#ffbc7a;--line:#cbd9d5}
+.academy-nav{display:flex;gap:12px 20px;align-items:center;justify-content:space-between}
+.academy-nav a:first-child{margin-right:auto}.academy-nav a{font-size:.92em;white-space:normal}
+.tool-panel{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:24px;align-items:start}
+.tool-panel>*{min-width:0}.tool-panel fieldset{margin-bottom:16px}
+.tool-panel label{display:grid;grid-template-columns:minmax(0,1fr) minmax(96px,145px);gap:12px;align-items:center}
+.tool-panel input,.tool-panel select,.tool-panel textarea{width:100%;min-width:0;font:inherit;border:1px solid #98aca8;border-radius:8px;padding:11px;background:white;color:var(--ocean)}
+.tool-panel textarea{min-height:84px;resize:vertical}
+.tool-panel select{white-space:normal}
+.tool-panel .wide{grid-column:1/-1}
+.metrics{border-radius:20px;background:var(--ocean);color:white;padding:28px;display:grid;gap:18px}
+.metrics p{margin:0}.metrics output{display:block;color:white;font-size:clamp(23px,3vw,38px);font-weight:750;margin:4px 0 0}
+.metrics small{color:#d8e6e3}.metrics strong{color:var(--gold)}
+.notice{padding:16px 20px;background:var(--mist);border-left:4px solid var(--teal);border-radius:8px;margin:18px 0;color:var(--ocean)}
+.tool-actions{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin:16px 0}
+.tool-actions button,.tool-actions .file-button{min-height:44px}
+.file-button{font:inherit;font-weight:700;display:inline-flex!important;align-items:center!important;padding:12px 16px;border:1px solid var(--teal);border-radius:8px;cursor:pointer;background:white}
+.file-button input{max-width:180px;font-size:13px;border:0;padding:0}
+.secondary{background:white;color:var(--teal);border:1px solid var(--teal)}
+.compact{font-size:13px;padding:7px 10px;margin:3px;background:var(--mist);color:var(--ocean)}
+.danger{background:#fff0ed;color:#8b2d15;border:1px solid #c98172}
+:focus-visible{outline:3px solid #c86a22;outline-offset:3px}
+#tool-status{min-height:1.6em;font-weight:650;margin:14px 0}
+#readiness-result{padding:24px;border:1px solid var(--line);border-radius:16px;background:white}
+#readiness-result ul{padding-left:22px;margin:0 0 24px}
+#readiness-result[hidden], [hidden]{display:none!important}
+.tool-panel .full-field{display:block}
+.tool-panel .full-field input,.tool-panel .full-field textarea{display:block;margin-top:8px}
+.table-wrap,.w{overflow:auto;max-width:100%;border-radius:8px}
+table{width:100%;border-collapse:collapse;min-width:520px;font-size:15px;background:white}
+th,td{padding:12px 14px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}
+th{background:#e5efeb;color:var(--ocean)}
+td{overflow-wrap:anywhere}
+.log-summary{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin:20px 0}
+.log-summary .metric{background:white;border:1px solid var(--line);border-radius:12px;padding:17px}
+.log-summary output{display:block;font-size:24px}.log-summary span{font-size:14px}
+.academy-article{max-width:900px;margin:0 auto 30px}
+.academy-article h1{max-width:24ch;font-size:clamp(34px,5vw,60px)}
+.academy-article p,.academy-article li{max-width:76ch}
+.academy-article .k{font-size:13px;font-weight:700;letter-spacing:.06em;color:var(--teal);margin-bottom:16px}
+.academy-article blockquote{margin:16px 0;padding:15px 20px;background:var(--mist);border-left:3px solid var(--teal)}
+.academy-article h2{margin-top:32px}
+@media (max-width:760px){.tool-panel{grid-template-columns:minmax(0,1fr)}.log-summary{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:440px){.tool-panel label{grid-template-columns:minmax(0,1fr);gap:6px}.academy-nav{gap:10px}.metrics{padding:20px}.tool-actions>*{max-width:100%}.file-button{flex-wrap:wrap}}
+@media print{.metrics{background:white;color:black;border:1px solid #666}.metrics output,.metrics small{color:black}.tool-actions, #clear-log{display:none!important}}
+[data-tool=readiness] label{grid-template-columns:minmax(0,1fr) minmax(155px,220px)}
+[data-tool=readiness] select{font-size:.92em}
+@media(min-width:761px){[data-tool=budget] .metrics{position:sticky;top:20px}}
+@media(max-width:760px){[data-tool=budget] .metrics{grid-row:1;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}[data-tool=budget] .metrics output{font-size:clamp(19px,4.7vw,32px)}}
+@media(max-width:440px){[data-tool=readiness] label{grid-template-columns:minmax(0,1fr)}main>header{padding:30px 0 8px}main>header p{font-size:1.04em}.notice{margin:12px 0 16px}.metrics{padding:16px}}
