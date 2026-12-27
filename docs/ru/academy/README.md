@@ -4,7 +4,9 @@
 
 ## Калькулятор, самооценка и личный журнал
 
-[Скачайте архив](https://github.com/IvanPaigin/open-sailing-guide/archive/refs/heads/main.zip) и распакуйте его. Откройте в браузере файл `docs/ru/academy/README.html` и выберите в меню «Смета», «Самооценка» или «Журнал». Записи хранятся в браузере. Для переноса или резервной копии выгрузите журнал в JSON.
+[Открыть SailClub Academy](https://ivanpaigin.github.io/open-sailing-guide/ru/academy/README.html) · [Калькулятор](https://ivanpaigin.github.io/open-sailing-guide/ru/training-cost.html) · [Самооценка](https://ivanpaigin.github.io/open-sailing-guide/ru/readiness.html) · [Журнал практики](https://ivanpaigin.github.io/open-sailing-guide/ru/skipper-logbook.html)
+
+Для работы без интернета [скачайте архив](https://github.com/IvanPaigin/open-sailing-guide/archive/refs/heads/main.zip) и распакуйте его. Откройте в браузере файл `docs/ru/academy/README.html` и выберите в меню «Смета», «Самооценка» или «Журнал». Записи хранятся в браузере. Для переноса или резервной копии выгрузите журнал в JSON.
 
 ## Хочу взять яхту с друзьями. С чего начать?
 

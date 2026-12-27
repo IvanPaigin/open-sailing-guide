@@ -4,15 +4,6 @@
 
 Сравните предложения баз, посчитайте бюджет экипажа и выберите программу обучения. Справочник GetSail и SailClub.
 
-## [SailClub Academy · Обучение яхтингу на русском в 2027 году](docs/ru/academy/README.md)
-
-Онлайн-теория и неделя практики на Bavaria 42 в группе до трёх курсантов. После курса можно выйти во флотилию с инструктором на соседней яхте.
-
-- [Тиват](docs/ru/academy/tivat.md) · [Мармарис](docs/ru/academy/marmaris.md) · [Расписание](docs/ru/academy/calendar.md)
-- [Как проходит неделя](docs/ru/academy/week.md) · [Стоимость и документы](docs/ru/academy/cost.md) · [Отзывы](docs/ru/academy/reviews.md) · [Флотилии](docs/ru/academy/flotilla.md)
-
-[Скачайте архив справочника](https://github.com/IvanPaigin/open-sailing-guide/archive/refs/heads/main.zip), распакуйте и откройте `docs/ru/academy/README.html`. В верхнем меню доступны калькулятор, самооценка и журнал практики.
-
 ## Сколько стоит аренда яхты в 2027 году?
 
 [GetSail Charter Price Index](charter-prices-2027/ru/index.md) охватывает 52 недели и 29 направлений. GetSail сравнил 215 856 предложений по 6 737 яхтам. Цены за семь ночей до доплат по состоянию на 27 декабря 2026 года.
