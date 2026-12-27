@@ -6,7 +6,7 @@ Start with the task you want to perform independently. Ask an instructor to asse
 
 ## SailClub graduate flotillas
 
-After a one-week course aboard the yacht owned by SailClub, graduates can join school flotillas to practise under instructor supervision. Before signing up, ask which tasks you will lead, where the instructor will be and how you will review manoeuvres together.
+After a one-week course aboard the yacht owned by SailClub, graduates can join school flotillas to practise under instructor supervision. The instructor sails alongside on a separate yacht, stays in radio contact, monitors docking and gives feedback over the radio when a correction is needed. Agree on the manoeuvres you will lead before departure.
 
 ## Example goal
 

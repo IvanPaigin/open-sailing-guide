@@ -1,0 +1,224 @@
+ref,market,base,quotes,yachts,starts,quotes_8plus
+GS27-1,Croatia,ACI Marina Milna,166,4,52,166
+GS27-1,Croatia,ACI Marina Pula,944,20,52,844
+GS27-1,Croatia,ACI Marina Skradin,935,28,52,692
+GS27-1,Croatia,ACI Marina Split,6337,183,52,5347
+GS27-1,Croatia,ACI Marina Trogir,3743,117,50,2877
+GS27-1,Croatia,ACI Marina Vodice,906,30,34,839
+GS27-1,Croatia,ACI Marina Šimuni,52,1,52,52
+GS27-1,Croatia,Amadria Yacht Marina,38,1,38,38
+GS27-1,Croatia,"Dubrovnik, Komolac, ACI Marina Dubrovnik",2573,77,52,2477
+GS27-1,Croatia,Luka Punat,76,4,48,47
+GS27-1,Croatia,"Malinska, Krk",32,1,32,32
+GS27-1,Croatia,"Marina Betina, Murter",435,14,52,435
+GS27-1,Croatia,Marina Drage,2208,61,41,1944
+GS27-1,Croatia,"Marina Frapa, Rogoznica",2678,105,52,2353
+GS27-1,Croatia,"Marina Hramina, Murter",2000,74,51,1158
+GS27-1,Croatia,Marina Kastela,7697,215,52,7198
+GS27-1,Croatia,"Marina Kornati, Biograd",7786,273,52,7119
+GS27-1,Croatia,"Marina Kremik, Primosten",3373,94,52,2916
+GS27-1,Croatia,"Marina Losinj, Mali Losinj",550,18,34,484
+GS27-1,Croatia,"Marina Mandalina, Sibenik",6502,168,52,6305
+GS27-1,Croatia,"Marina Novi, Novi Vinodolski",36,1,36,36
+GS27-1,Croatia,Marina Pirovac,2168,80,52,1829
+GS27-1,Croatia,"Marina Punat, Krk",4784,184,52,3315
+GS27-1,Croatia,"Marina Tehnomont Veruda, Pula",3578,126,52,2485
+GS27-1,Croatia,Marina Vinišće,47,1,47,0
+GS27-1,Croatia,Marina Vrsar,419,18,32,106
+GS27-1,Croatia,Marina Zadar (ex. Tankerkomerc),2577,88,52,1995
+GS27-1,Croatia,"Marina Zenta, Split",433,9,52,200
+GS27-1,Croatia,"Marina Šangulin, Biograd",792,33,34,707
+GS27-1,Croatia,"Marina, Luka Marina (near Trogir)",361,20,52,353
+GS27-1,Croatia,"Marina, Marina Agana (near Trogir)",38,1,38,38
+GS27-1,Croatia,"Olive Island Marina, Sutomiscica (Ugljan)",46,1,46,46
+GS27-1,Croatia,Omiš,10,1,10,10
+GS27-1,Croatia,"Pula, ACI Marina Pomer",1364,52,52,1296
+GS27-1,Croatia,"Pula, Marina Polesana",2666,82,52,2121
+GS27-1,Croatia,Rogač (Šolta),481,10,52,433
+GS27-1,Croatia,Split Harbour,78,2,40,78
+GS27-1,Croatia,"Split, West Coast (Zapadna obala)",786,24,52,786
+GS27-1,Croatia,"Sukosan, D-Marin Dalmacija Marina",5087,140,52,4876
+GS27-1,Croatia,Tribunj D-Marin,256,7,52,256
+GS27-1,Croatia,"Trogir, Marina Trogir (ex.SCT)",4665,151,52,4605
+GS27-1,Croatia,"Trogir, Yachtclub Seget (Marina Baotić)",5403,206,52,5287
+GS27-1,Croatia,"Zadar, D-Marin Borik",98,3,52,98
+GS27-100116,Greece,"Athens, Agios Kosmas marina",37,1,37,0
+GS27-100116,Greece,"Athens, Alimos marina",15949,482,52,14888
+GS27-100116,Greece,"Athens, Attica, Nea Peramos Marina",974,27,52,939
+GS27-100116,Greece,"Athens, Flisvos Delta marina",30,1,30,30
+GS27-100116,Greece,"Athens, Kalympaki marina",67,2,36,67
+GS27-100116,Greece,"Athens, Marina Delta Kallithea",24,1,24,24
+GS27-100116,Greece,"Athens, Zea Marina",194,5,52,194
+GS27-100116,Greece,"Corfu, Benitses Port Yacht Marina",741,26,52,741
+GS27-100116,Greece,"Corfu, Gouvia Marina",6356,190,52,4897
+GS27-100116,Greece,Keramoti,30,1,30,30
+GS27-100116,Greece,"Kos, Kos Marina",2379,91,52,2240
+GS27-100116,Greece,Lavrion - Olympic Marine,2250,62,52,2103
+GS27-100116,Greece,"Lavrion, main port",2220,77,52,1964
+GS27-100116,Greece,"Lefkada, Nydri, Armonia Hotel",470,16,39,470
+GS27-100116,Greece,Lefkas main port,3574,100,52,2962
+GS27-100116,Greece,"Lefkas, D-Marin",5852,169,52,5027
+GS27-100116,Greece,"Lefkas, Lygia Marina",495,13,52,495
+GS27-100116,Greece,"Lefkas, Nikiana Marina",330,11,52,330
+GS27-100116,Greece,"Lefkas, Perigiali",1150,27,52,1150
+GS27-100116,Greece,"Lefkas, Sivota Bay",149,3,52,149
+GS27-100116,Greece,"Lefkas, Vliho",350,8,51,350
+GS27-100116,Greece,Limenas Port Thassos,104,2,52,104
+GS27-100116,Greece,"Megara, Port Pachi",96,2,51,49
+GS27-100116,Greece,Mykonos,254,9,52,254
+GS27-100116,Greece,Nikiti,622,16,51,571
+GS27-100116,Greece,Nydri b. Lefkas,117,4,36,117
+GS27-100116,Greece,Palairos,698,22,52,698
+GS27-100116,Greece,Paros,81,2,52,81
+GS27-100116,Greece,"Paros, Paroikia Marina",1120,35,52,1120
+GS27-100116,Greece,"Paros, Piso Livadi Port",315,10,39,315
+GS27-100116,Greece,"Port Sami, Kefalonia",93,2,51,93
+GS27-100116,Greece,Port of Avdira,226,11,45,188
+GS27-100116,Greece,Port of Kavala,45,1,45,45
+GS27-100116,Greece,Preveza Marina,463,10,52,414
+GS27-100116,Greece,"Preveza, Cleopatra Marina",204,4,52,204
+GS27-100116,Greece,"Preveza, Main Port",1828,60,52,1625
+GS27-100116,Greece,"Preveza, Mytikas",154,11,33,154
+GS27-100116,Greece,"Pylos,  Pylos Marina",46,1,46,46
+GS27-100116,Greece,Rhodes New Marina,2122,68,52,1940
+GS27-100116,Greece,"Rhodes, Mandraki Port",199,6,42,96
+GS27-100116,Greece,Skiathos,739,32,52,721
+GS27-100116,Greece,"Skopelos, Neo Klima Harbor",314,9,39,278
+GS27-100116,Greece,Volos,1403,46,52,1100
+GS27-100116,Greece,"Volos, Platania Marina",254,7,52,254
+GS27-100116,Greece,"Yacht Club Marina Salamina, Athens area",92,2,49,92
+GS27-100116,Greece,Zakynthos,181,6,39,181
+GS27-100147,Italy,"Cagliari, Marina di Bonaria",322,9,43,284
+GS27-100147,Italy,Cala dei Sardi,45,1,45,0
+GS27-100147,Italy,Capo D'orlando Marina,917,28,52,856
+GS27-100147,Italy,"Castellammare, Marina di Stabia",667,19,52,596
+GS27-100147,Italy,Golfo Aranci Marina Dell’Isola,643,20,40,245
+GS27-100147,Italy,Marina D'Arechi,185,4,52,185
+GS27-100147,Italy,"Marina Poseidon, Milazzo",79,3,30,79
+GS27-100147,Italy,"Marina Santa Maria Maggiore, Milazzo",105,3,38,105
+GS27-100147,Italy,Marina di Procida,506,12,52,417
+GS27-100147,Italy,Marina di San Vincenzo Toscana,647,17,52,408
+GS27-100147,Italy,Marina di Scarlino - Follonica,721,18,52,721
+GS27-100147,Italy,Marsala,416,11,42,376
+GS27-100147,Italy,Naples,50,1,50,50
+GS27-100147,Italy,"Naples, Pozzuoli",423,15,36,423
+GS27-100147,Italy,Olbia,963,35,50,931
+GS27-100147,Italy,"Olbia, Marina di Cugnana",384,9,52,384
+GS27-100147,Italy,"Palermo, Marina Si.Ti.mar",285,8,42,206
+GS27-100147,Italy,"Palermo, Marina di La Cala",308,9,43,231
+GS27-100147,Italy,Piombino - Marina Arcipelago Toscano,273,8,45,273
+GS27-100147,Italy,"Portisco, Marina di Cala dei Sardi",29,1,29,0
+GS27-100147,Italy,"Portisco, Marina di Portisco",1825,47,52,1461
+GS27-100147,Italy,Porto Bari,52,1,52,52
+GS27-100147,Italy,"Porto Rotondo, Marina di Asfodeli",51,1,51,51
+GS27-100147,Italy,Porto di Cecina,402,9,52,352
+GS27-100147,Italy,Procida,992,24,52,753
+GS27-100147,Italy,Punta Ala,289,7,45,289
+GS27-100147,Italy,Salerno,701,15,52,701
+GS27-100147,Italy,"Salerno, Marina d'Arechi",218,5,52,218
+GS27-100147,Italy,"Sardinia, Cannigione",1699,46,52,1545
+GS27-100147,Italy,"Sardinia, Marina di Porto Rotondo",44,1,44,0
+GS27-100147,Italy,"Sardinia, Punta Nuraghe",762,19,52,636
+GS27-100147,Italy,"Sicily, Portorosa",2046,62,52,1845
+GS27-100147,Italy,"Tropea, Porto di Tropea",165,7,33,143
+GS27-100147,Italy,Vibo Valentia,50,1,50,50
+GS27-100118,France,"Arzon, Port Crouesty",4481,115,48,2586
+GS27-100118,France,"Corsica, Ajaccio, Port De Plaisance Charles Ornano",185,11,34,148
+GS27-100118,France,"Corsica, Ajaccio, Port Tino Rossi",347,10,52,175
+GS27-100118,France,"Corsica, Pianottoli",122,6,25,122
+GS27-100118,France,"Cote D'Azur, Port Pin Rolland",570,25,36,570
+GS27-100118,France,"French Atlantic, La Rochelle",709,16,52,486
+GS27-100118,France,Golf Juan,222,10,29,85
+GS27-100118,France,Hyeres Port Saint Pierre,498,25,51,478
+GS27-100118,France,"Larmor, Port du Kernevel",138,3,49,138
+GS27-100118,France,"Le Ciotat, Port de Plaisance",21,1,21,21
+GS27-100118,France,Lorient - Kernevel,1599,38,52,835
+GS27-100118,France,Marines de Cogolin,85,5,29,85
+GS27-100118,France,"Marseille, Corbières Port Services",623,17,52,497
+GS27-100118,France,"Marseille, Marina Vieux Port",457,14,52,301
+GS27-100118,France,Port de Bandol,313,11,52,161
+GS27-100118,France,Port de La Trinité sur Mer,2717,75,51,1613
+GS27-100118,France,Port de St. Mandrier sur Mer,52,1,52,52
+GS27-100118,France,"Quiberon, Port Haliguen",1067,30,50,559
+GS27-100118,France,St. Raphael,240,12,29,215
+GS27-100118,France,"Toulon, Vieille Darse",1185,32,52,952
+GS27-100181,Turkey,"Bodrum, Gümbet Marina",51,1,51,51
+GS27-100181,Turkey,"Bodrum, Milta Marina",182,4,52,104
+GS27-100181,Turkey,Bodrum/Turgutreis/D-Marin,378,8,52,326
+GS27-100181,Turkey,Fethiye Yelken ve Spor Kulübü,43,1,43,0
+GS27-100181,Turkey,"Fethiye, Buba Marina",52,1,52,52
+GS27-100181,Turkey,"Fethiye, Ece Saray Marina Resort",3705,80,52,2580
+GS27-100181,Turkey,"Fethiye, Fethiye Sailing Club",226,5,52,186
+GS27-100181,Turkey,"Fethiye, Lykia Yacht Club",478,10,52,478
+GS27-100181,Turkey,"Fethiye, Marina Imbat",238,5,52,96
+GS27-100181,Turkey,"Fethiye, Yacht Classic Hotel Marina",1577,39,52,1244
+GS27-100181,Turkey,"Fethiye, Yacht Club Mai",947,23,52,675
+GS27-100181,Turkey,"Fethiye, Yes Marina",316,7,52,119
+GS27-100181,Turkey,Göcek,1558,38,52,1014
+GS27-100181,Turkey,Göcek Club Marina,491,16,38,170
+GS27-100181,Turkey,Göcek Mucev Marina,579,15,52,469
+GS27-100181,Turkey,"Göcek, Taşyaka Marinet / Bedri Rahmi",345,8,52,201
+GS27-100181,Turkey,Göcek/D-Marin,662,14,52,612
+GS27-100181,Turkey,Göcek/Skopea Marina,153,3,52,101
+GS27-100181,Turkey,Kas Marina,18,2,9,9
+GS27-100181,Turkey,Marmaris Adakoy Marina,101,2,52,101
+GS27-100181,Turkey,"Marmaris, Albatros Marina",1117,26,52,980
+GS27-100181,Turkey,"Marmaris, Joya Del Mar Marina",52,1,52,52
+GS27-100181,Turkey,"Marmaris, Netsel Marina",285,7,52,246
+GS27-100181,Turkey,"Orhaniye, Martı Marina",634,13,52,392
+GS27-100181,Turkey,"Orhaniye, Palmiye Marina",683,14,52,290
+GS27-100181,Turkey,Setur Göcek Village Port,1428,33,52,894
+GS27-126446,British Virgin Islands,"BVI, Hodge's Creek Marina",3163,146,47,2827
+GS27-126446,British Virgin Islands,"BVI, Soper's Hole Wharf & Marina",56,2,30,0
+GS27-126446,British Virgin Islands,"BVI, Tortola, Nanny Cay Marina",1377,66,52,618
+GS27-126446,British Virgin Islands,"BVI, Tortola, Ritter House Marina",909,57,39,559
+GS27-126446,British Virgin Islands,"BVI, Tortola, Village Cay Marina",431,23,51,230
+GS27-485571,Caribbean,"Grenada, Port Louis Marina",247,8,52,196
+GS27-485571,Caribbean,"Guadeloupe, La Marina Bas du Fort",1248,46,52,1220
+GS27-485571,Caribbean,"Martinique, Le Marin",2188,89,52,2090
+GS27-485571,Caribbean,"St. Martin, Marina de L'Anse Marcel",925,37,50,925
+GS27-485571,Caribbean,"St. Vincent & Grenadines, Blue Lagoon Marina",385,16,52,183
+GS27-100119,Spain,Arenal/Playa de Palma,592,12,52,442
+GS27-100119,Spain,"Ibiza, Club Nàutic Sant Antoni de Portmany",71,4,36,71
+GS27-100119,Spain,Lanzarote,29,1,29,29
+GS27-100119,Spain,"Mallorca, Cala D`or",97,2,52,97
+GS27-100119,Spain,"Mallorca, Can Pastilla",273,14,32,273
+GS27-100119,Spain,"Mallorca, Porto Colom",326,14,49,284
+GS27-100119,Spain,"Mallorca, Real Club Nautic Pollenca",166,4,49,166
+GS27-100119,Spain,Marina d'Empuriabrava,217,6,39,148
+GS27-100119,Spain,"Palma de Mallorca,  Port Andratx",46,1,46,0
+GS27-100119,Spain,"Palma de Mallorca, La Lonja",719,22,50,669
+GS27-100119,Spain,"Palma de Mallorca, Marina Naviera Balear",230,11,33,159
+GS27-100119,Spain,"Palma de Mallorca, Real Club Nautico",207,9,33,163
+GS27-100119,Spain,Port Mataró,7,1,7,0
+GS27-100119,Spain,Port Olímpic de Barcelona,35,1,35,0
+GS27-100119,Spain,Port of Denia,51,1,51,0
+GS27-100119,Spain,"Tenerife, San Miguel Marina",176,6,49,107
+GS27-100158,Germany,"Rostock, Marina Hohe Düne",48,2,27,0
+GS27-124874,Seychelles,"Seychelles, Mahe",159,6,49,159
+GS27-124874,Seychelles,"Seychelles, Mahe, Eden Island Marina",2316,69,52,2316
+GS27-124874,Seychelles,"Seychelles, Praslin",423,16,52,411
+GS27-100174,Thailand,"Phuket, Ao Po Grand Marina",314,10,51,314
+GS27-100174,Thailand,"Phuket, Royal Phuket Marina",38,1,38,38
+GS27-100174,Thailand,"Phuket, Yacht Haven Marina",2090,72,52,1512
+GS27-100174,Thailand,"Thailand, Koh Chang",146,8,30,127
+GS27-491658,Bahamas,"Bahamas, Abacos, Boat Harbour Marina",245,16,52,102
+GS27-491658,Bahamas,"Marsh Harbour, Conch Inn Marina",511,12,52,511
+GS27-491658,Bahamas,"Nassau, Palm Cay Marina",665,31,52,613
+GS27-842497,French Polynesia,"Polynesia, Raiatea",745,36,52,745
+GS27-100144,Slovenia,Izola,1086,24,52,996
+GS27-100161,Mexico,"La Paz, Costa Baja Marina",753,20,52,753
+GS27-1222032,United States Virgin Islands,"St. Thomas, Frenchtown Marina",288,22,37,80
+GS27-100143,Montenegro,Porto Montenegro,456,10,52,363
+GS27-100143,Montenegro,"Tivat, Jamb Marina",52,1,52,52
+GS27-100143,Montenegro,"Tivat, Luštica Bay Marina",52,1,52,52
+GS27-100105,USA,"Annapolis, Chesapeake Bay",137,7,33,29
+GS27-100105,USA,"San Diego, Harbor Island",104,2,52,0
+GS27-100155,Sweden,Lidingö-Gȧshaga,55,8,15,23
+GS27-100164,Brazil,Farol de Paraty Marina,494,13,51,318
+GS27-100117,Netherlands,Ijsselmeer/Lelystad Haven,154,7,32,24
+GS27-100156,Norway,Tromso,136,3,52,136
+GS27-118437,Panama,"San Blas, Corazon de Jesus",125,4,47,110
+GS27-1222014,Tanzania,"Zanzibar, Azam Marine",148,5,45,148
+GS27-118436,Maldives,"Maldives, Male",44,1,44,44
+GS27-555408,Mauritius,"La Balise Marina, Mauritius",112,3,46,112

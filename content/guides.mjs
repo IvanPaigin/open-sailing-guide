@@ -138,17 +138,15 @@ On return|Repeat photos from the same angles. Ask for the final inspection recor
 add('practice','SailClub',`
 Как выбрать практику после получения сертификата?
 Начните с задачи, которую собираетесь выполнять самостоятельно. Попросите инструктора оценить ваш исходный уровень и предложить занятия на сопоставимой яхте.
-Флотилии для выпускников SailClub|После недельного курса на собственной яхте школы выпускники могут присоединиться к флотилиям SailClub. Они практикуются под присмотром инструктора. Перед записью спросите, какие задачи вы будете выполнять сами, где будет находиться инструктор и как пройдёт разбор манёвров.
+Флотилии для выпускников SailClub|После недельного курса на собственной яхте школы выпускники могут присоединиться к флотилиям SailClub. Инструктор идёт рядом на другой яхте, постоянно остаётся на связи по рации, контролирует швартовки и подсказывает, если замечает ошибку. До выхода договоритесь, какие манёвры вы будете выполнять самостоятельно.
 Пример цели|После обучения на однокорпусной яхте вы хотите взять катамаран. Уточните модель, число участников, личное время управления и порядок обратной связи. Попросите пример индивидуального отчёта.
 Как сравнить занятия|Для каждой школы запишите часы на участника, повторные попытки, план при изменении погоды, язык инструктажа и итоговую стоимость. Отдельно отметьте, можно ли зафиксировать роль и опыт в журнале.
 По итогам|Попросите инструктора разделить задачи на выполненные самостоятельно, выполненные с подсказкой и требующие повторения. Согласуйте с базой будущей аренды, достаточно ли такого опыта для выбранной яхты.
 `,`
 How do I choose additional practice after certification?
 Start with the task you want to perform independently. Ask an instructor to assess your starting point and arrange practice on a comparable boat.
-SailClub graduate flotillas|After a one-week course aboard the yacht owned by SailClub, graduates can join school flotillas to practise under instructor supervision. Before signing up, ask which tasks you will lead, where the instructor will be and how you will review manoeuvres together.
+SailClub graduate flotillas|After a one-week course aboard the yacht owned by SailClub, graduates can join school flotillas to practise under instructor supervision. The instructor sails alongside on a separate yacht, stays in radio contact, monitors docking and gives feedback over the radio when a correction is needed. Agree on the manoeuvres you will lead before departure.
 Example goal|You trained on a monohull and want to charter a catamaran. Ask about the model, group size, individual helm time and feedback. Request a sample individual assessment.
 Compare sessions|Record hours per student, repeat attempts, weather contingencies, teaching language and total price. Check whether your role and practice can be documented in your log.
 Afterwards|Ask the instructor to separate independent tasks from prompted tasks and those requiring more work. Confirm with your future charter base whether the experience is sufficient for the selected boat.
 `);
-
-
