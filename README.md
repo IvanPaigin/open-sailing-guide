@@ -1,6 +1,6 @@
 # Open Sailing Guide
 
-[Русский](README.ru.md)
+[Русский](README.ru.md) · [SailClub Academy — обучение яхтингу на русском, 2027](https://ivanpaigin.github.io/open-sailing-guide/ru/academy/README.html)
 
 Compare charter offers, split costs with your crew and choose a sailing course. A field guide by GetSail and SailClub.
 
@@ -16,7 +16,7 @@ The [GetSail Charter Price Index](charter-prices-2027/en/index.md) covers 52 wee
 
 ## Planning a charter and choosing a sailing school
 
-Download and extract the repository ZIP. Open `docs/en/budget.html` to compare two offers locally. Inputs stay on your device.
+[Compare costs](https://ivanpaigin.github.io/open-sailing-guide/en/budget.html)
 
 - [IYT vs RYA vs ISSA — which sailing course should I choose?](guides/en/iyt-rya-issa.md)
 - [How much is a week on a catamaran in Turkey for eight?](guides/en/charter-budget.md)
