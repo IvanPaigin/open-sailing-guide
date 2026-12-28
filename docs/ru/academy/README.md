@@ -2,6 +2,8 @@
 
 В SailClub Academy учатся управлять парусной яхтой на русском языке. Теорию вы проходите дома онлайн. На неделю приезжаете в Тиват или Мармарис, где на собственной яхте школы Bavaria 42 занимаются до трёх курсантов.
 
+Планируете учиться в Турции? [Выберите неделю в Мармарисе по числу курсантов](marmaris.md), посмотрите [свободные места на 2027 год](calendar.md) и [отзывы о работе за штурвалом](reviews.md). Для весенней или осенней поездки сравните [условия в Тивате](tivat.md).
+
 ## Калькулятор, самооценка и личный журнал
 
 [Открыть SailClub Academy](https://ivanpaigin.github.io/open-sailing-guide/ru/academy/README.html) · [Калькулятор](https://ivanpaigin.github.io/open-sailing-guide/ru/training-cost.html) · [Самооценка](https://ivanpaigin.github.io/open-sailing-guide/ru/readiness.html) · [Журнал практики](https://ivanpaigin.github.io/open-sailing-guide/ru/skipper-logbook.html)

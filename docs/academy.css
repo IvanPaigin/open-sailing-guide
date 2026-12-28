@@ -49,3 +49,4 @@ td{overflow-wrap:anywhere}
 @media(min-width:761px){[data-tool=budget] .metrics{position:sticky;top:20px}}
 @media(max-width:760px){[data-tool=budget] .metrics{grid-row:1;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}[data-tool=budget] .metrics output{font-size:clamp(19px,4.7vw,32px)}}
 @media(max-width:440px){[data-tool=readiness] label{grid-template-columns:minmax(0,1fr)}main>header{padding:30px 0 8px}main>header p{font-size:1.04em}.notice{margin:12px 0 16px}.metrics{padding:16px}}
+.sc-dates{overflow-x:auto;margin:1.5rem 0}.sc-dates caption{text-align:left;font-weight:bold;padding:10px 0}.academy-article .sc-dates table{min-width:0;width:100%;font-size:clamp(14px,2vw,17px)}.sc-dates td:last-child{white-space:nowrap}@media(max-width:540px){.academy-article .sc-dates th,.academy-article .sc-dates td{padding:7px 4px;overflow-wrap:anywhere}}
