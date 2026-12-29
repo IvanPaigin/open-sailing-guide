@@ -17,6 +17,10 @@ https://ivanpaigin.github.io/open-sailing-guide/ru/academy/gocek-mooring.html
 https://ivanpaigin.github.io/open-sailing-guide/ru/academy/handover.html
 https://ivanpaigin.github.io/open-sailing-guide/ru/academy/levelup.html
 https://ivanpaigin.github.io/open-sailing-guide/ru/academy/marmaris.html
+https://ivanpaigin.github.io/open-sailing-guide/ru/academy/moscow-cost.html
+https://ivanpaigin.github.io/open-sailing-guide/ru/academy/moscow-school.html
+https://ivanpaigin.github.io/open-sailing-guide/ru/academy/moscow-start.html
+https://ivanpaigin.github.io/open-sailing-guide/ru/academy/moscow-work.html
 https://ivanpaigin.github.io/open-sailing-guide/ru/academy/navigation.html
 https://ivanpaigin.github.io/open-sailing-guide/ru/academy/offline-navigation.html
 https://ivanpaigin.github.io/open-sailing-guide/ru/academy/packing.html
